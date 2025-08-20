@@ -1,0 +1,422 @@
+{
+    "title": "Imgur_20_08_click and more",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 930,
+            "height": 1039,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://imgur.com/t/denmark",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://imgur.com/t/denmark",
+                    "title": "Denmark Memes and Images - Imgur"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.desktop-app > div"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div"
+                ],
+                [
+                    "pierce/div.desktop-app > div"
+                ]
+            ],
+            "offsetY": 757,
+            "offsetX": 825
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.desktop-app > div"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div"
+                ],
+                [
+                    "pierce/div.desktop-app > div"
+                ]
+            ],
+            "offsetY": 1162,
+            "offsetX": 866
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Found-on-google-street-view-7-S-ndergade-Silkeborg-Central-Denmark-Region"
+                ],
+                [
+                    "#Col-Child-rC3mi8I-0 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-rC3mi8I-0\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-rC3mi8I-0 img"
+                ]
+            ],
+            "offsetY": 100,
+            "offsetX": 201,
+            "assertedEvents": [
+                {
+                    "type": "navigation"
+                }
+            ]
+        },
+        {
+            "type": "waitForElement",
+            "selectors": [
+                [
+                    ".cls"
+                ]
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Just-trip-to-ZOO"
+                ],
+                [
+                    "#Col-Child-Ttv74JF-0 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-Ttv74JF-0\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-Ttv74JF-0 img"
+                ]
+            ],
+            "offsetY": 123,
+            "offsetX": 142,
+            "assertedEvents": [
+                {
+                    "type": "navigation"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/BLOONS"
+                ],
+                [
+                    "#Col-Child-H9rvTMl-1 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-H9rvTMl-1\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-H9rvTMl-1 img"
+                ]
+            ],
+            "offsetY": 111,
+            "offsetX": 227,
+            "assertedEvents": [
+                {
+                    "type": "navigation"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Found-on-google-street-view-7-S-ndergade-Silkeborg-Central-Denmark-Region"
+                ],
+                [
+                    "#Col-Child-rC3mi8I-0 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-rC3mi8I-0\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-rC3mi8I-0 img"
+                ]
+            ],
+            "offsetY": 95,
+            "offsetX": 153,
+            "assertedEvents": [
+                {
+                    "type": "navigation"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/windy-day-beach"
+                ],
+                [
+                    "#Col-Child-ahMF60o-3 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-ahMF60o-3\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-ahMF60o-3 img"
+                ]
+            ],
+            "offsetY": 48,
+            "offsetX": 126,
+            "assertedEvents": [
+                {
+                    "type": "navigation"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(7) > div > div > div:nth-of-type(1) div.Spinner"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-GAex9pj-3\"]/a/div/div[1]/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(7) > div > div > div:nth-of-type(1) div.Spinner"
+                ]
+            ],
+            "offsetY": 259,
+            "offsetX": 128,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?p=164125&userIdMacro=PM_UID&gdpr=1&gdpr_consent=CQV-_kAQV-_kAEsACBENB3FoAP_gAEPgACiQKVpB7C7NbSFD-L53aPsEMIxHVvABQoQAAASBAmABSAKQIAQCgkAYFASABCACAAAAICRBIQIECAAAAUAAAIABIABEAAgEACAKJAAEgAEAAABIAAACAIAAEAAIAAAAEAAAmAgIAIJASAAAgAAAAAAAAAAAABAQAACAAAAAAAAAAQAAAAAAAQAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCClaQewuzW0hQ_i4V2D7BDCMV1bwAUKEAAAEgQJgAUgCkCAEApJAEgRAgAAgAAAAACAkQSAACAgIAABAAQCAASAARAAIAAAgCCAABIABAAAAQAAAAgCAABAACAAAABAAAIkICACCQkgAAAAAACAAAACAAAAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAggAAA&predirect=https%3A%2F%2Fs.ad.smaato.net%2Fc%2F%3FdspId%3D1001565%26dspCookie%3DPM_UID%26gdpr%3D1%26gdpr_consent%3DCQV-_kAQV-_kAEsACBENB3FoAP_gAEPgACiQKVpB7C7NbSFD-L53aPsEMIxHVvABQoQAAASBAmABSAKQIAQCgkAYFASABCACAAAAICRBIQIECAAAAUAAAIABIABEAAgEACAKJAAEgAEAAABIAAACAIAAEAAIAAAAEAAAmAgIAIJASAAAgAAAAAAAAAAAABAQAACAAAAAAAAAAQAAAAAAAQAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCClaQewuzW0hQ_i4V2D7BDCMV1bwAUKEAAAEgQJgAUgCkCAEApJAEgRAgAAgAAAAACAkQSAACAgIAABAAQCAASAARAAIAAAgCCAABIABAAAAQAAAAgCAABAACAAAABAAAIkICACCQkgAAAAAACAAAACAAAAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAggAAA",
+                    "title": "Sigh...Unzip - Album on Imgur"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Options Menu"
+                ],
+                [
+                    "div.Gallery-Header div.Dropdown-title > svg"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div/div[5]/div/div[1]/div[2]/div/div[1]/div[1]/div[1]/div[2]/div/div[1]/svg"
+                ],
+                [
+                    "pierce/div.Gallery-Header div.Dropdown-title > svg"
+                ]
+            ],
+            "offsetY": 9.953125,
+            "offsetX": 7.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.Gallery-Content div.Meta"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div/div[5]/div/div[1]/div[2]/div/div[1]/div[1]/div[1]/div[1]/div[2]"
+                ],
+                [
+                    "pierce/div.Gallery-Content div.Meta"
+                ],
+                [
+                    "text/2,941 Views•July"
+                ]
+            ],
+            "offsetY": 5.90625,
+            "offsetX": 381.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "span.PostVideoControls-state > span"
+                ],
+                [
+                    "xpath///*[@id=\"PostVideoControls-uVjIeDu\"]/div[2]/span[1]/span"
+                ],
+                [
+                    "pierce/span.PostVideoControls-state > span"
+                ]
+            ],
+            "offsetY": 11.3125,
+            "offsetX": 1.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#CommentsList-GAex9pj-headline"
+                ],
+                [
+                    "xpath///*[@id=\"CommentsList-GAex9pj-headline\"]"
+                ],
+                [
+                    "pierce/#CommentsList-GAex9pj-headline"
+                ],
+                [
+                    "text/3 CommentsExpand"
+                ]
+            ],
+            "offsetY": 22.703125,
+            "offsetX": 547.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.CommentsList-headline--expand > span"
+                ],
+                [
+                    "xpath///*[@id=\"CommentsList-GAex9pj-headline\"]/div[2]/span"
+                ],
+                [
+                    "pierce/div.CommentsList-headline--expand > span"
+                ],
+                [
+                    "text/Expand All"
+                ]
+            ],
+            "offsetY": 7.078125,
+            "offsetX": 42.109375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.CommentsList-headline--expand > span"
+                ],
+                [
+                    "xpath///*[@id=\"CommentsList-GAex9pj-headline\"]/div[2]/span"
+                ],
+                [
+                    "pierce/div.CommentsList-headline--expand > span"
+                ],
+                [
+                    "text/Expand All"
+                ]
+            ],
+            "offsetY": 7.078125,
+            "offsetX": 49.734375
+        },
+        {
+            "type": "navigate",
+            "url": "https://imgur.com/t/denmark",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://imgur.com/t/denmark",
+                    "title": "Imgur: The magic of the Internet"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/old-apple-tree-is-great-playground"
+                ],
+                [
+                    "#Col-Child-labmPlh-4 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-labmPlh-4\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-labmPlh-4 img"
+                ]
+            ],
+            "offsetY": 117,
+            "offsetX": 132
+        },
+        {
+            "type": "navigate",
+            "url": "https://imgur.com/t/denmark",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://imgur.com/t/denmark",
+                    "title": "Denmark Memes and Images - Imgur"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/s-called-Hans-Island-friendly-dispute-was-settled-June-of-2022"
+                ],
+                [
+                    "#Col-Child-Jfxce6v-2 img"
+                ],
+                [
+                    "xpath///*[@id=\"Col-Child-Jfxce6v-2\"]/a/div/div[1]/div/img"
+                ],
+                [
+                    "pierce/#Col-Child-Jfxce6v-2 img"
+                ]
+            ],
+            "offsetY": 185,
+            "offsetX": 147,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://btloader.com/trustedIframe.html?o=6282837909569536&tid=2QOkTjM5Sk-mw739vCd3j-98c7d59f2e&upapi=true",
+                    "title": "Imgur: The magic of the Internet"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.CommentsList-comments--loading span"
+                ],
+                [
+                    "xpath///*[@id=\"CommentsList-Jfxce6v\"]/div[3]/div/div[2]/div/button/div[2]/span"
+                ],
+                [
+                    "pierce/div.CommentsList-comments--loading span"
+                ],
+                [
+                    "text/Load more comments"
+                ]
+            ],
+            "offsetY": 6.875,
+            "offsetX": 74.421875
+        }
+    ]
+}
